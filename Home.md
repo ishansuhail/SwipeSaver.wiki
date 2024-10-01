@@ -75,3 +75,8 @@ This wiki has detailed information about our project, how to set it up locally, 
   * **`git branch`**
 * To switch to a different branch:
   * **`git checkout branch_name`**
+
+### Database Admin Login
+* **Username**: SSAdmin
+* **Password**: SwipeSaver2024
+* **Access**: localhost:8000/admin/
