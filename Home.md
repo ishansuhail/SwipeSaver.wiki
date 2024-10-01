@@ -78,5 +78,5 @@ This wiki has detailed information about our project, how to set it up locally, 
 
 ### Database Admin Login
 * **Username**: SSAdmin
-* **Password**: SwipeSaver2024
+* **Password**: helloswipesaver
 * **Access**: localhost:8000/admin/
