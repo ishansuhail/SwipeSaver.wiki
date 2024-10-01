@@ -35,7 +35,7 @@ This wiki has detailed information about our project, how to set it up locally, 
 * SwipeSaver gets the menu items from RPI's food vendor (Sodexo). Currently, we are web scraping the data directly from the website using Beautiful Soup every time the user clicks on a dining hall page. However, we are in the process of implementing a database so we can web scrape once a day (at 12:01 am when the menus change over to the current day) and store the food items instead.
 
 
-## Local Setup
+## Code Information / Local Setup
 ### 1.) Cloning the Repository
 * Under the Code Tab, click the green dropdown that says "Code"
 * Copy the cloning link, paste it in your browser, and a clone of the repo should be downloaded
